@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ruta Rafa 2026: Belledonne vs Ecrins</title>
+    <meta
+      name="description"
+      content="Resumen comparativo de dos rutas de 3 dias y 2 noches en refugio: Belledonne Lac Blanc y Ecrins Valgaudemar."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #1d2522;
+        --muted: #5f6b65;
+        --line: #d8dfd8;
+        --paper: #f8f6ef;
+        --panel: #ffffff;
+        --pine: #1f5f52;
+        --moss: #6f8c4f;
+        --ice: #d8ecf0;
+        --stone: #ebe5d8;
+        --warning: #9b5c25;
+        --shadow: 0 18px 60px rgba(30, 37, 34, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        background:
+          linear-gradient(180deg, rgba(216, 236, 240, 0.55), transparent 330px),
+          var(--paper);
+        color: var(--ink);
+        line-height: 1.55;
+      }
+
+      a {
+        color: var(--pine);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.18em;
+      }
+
+      header {
+        padding: 56px 24px 28px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .wrap {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .eyebrow {
+        margin: 0 0 10px;
+        color: var(--pine);
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.15;
+        letter-spacing: 0;
+      }
+
+      h1 {
+        max-width: 850px;
+        margin: 0;
+        font-size: clamp(2.2rem, 6vw, 4.6rem);
+      }
+
+      .intro {
+        max-width: 760px;
+        margin: 20px 0 0;
+        color: var(--muted);
+        font-size: 1.08rem;
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 28px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .pill {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.72);
+        padding: 8px 12px;
+        color: #33403b;
+        font-size: 0.92rem;
+        font-weight: 650;
+      }
+
+      main {
+        padding: 36px 0 56px;
+      }
+
+      .summary {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-bottom: 28px;
+      }
+
+      .note,
+      .card,
+      .route {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+      }
+
+      .note {
+        padding: 18px;
+      }
+
+      .note h2,
+      .note h3,
+      .card h2,
+      .route h2 {
+        margin: 0 0 10px;
+      }
+
+      .note p,
+      .card p,
+      .route p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .routes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .route {
+        overflow: hidden;
+      }
+
+      .route-head {
+        padding: 22px;
+        color: #fff;
+      }
+
+      .route-head.belledonne {
+        background:
+          linear-gradient(135deg, rgba(31, 95, 82, 0.94), rgba(72, 109, 124, 0.88)),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 320'%3E%3Cpath fill='%23ffffff22' d='M0 240 120 135l72 54 96-128 104 134 70-74 112 115 80-87 246 171H0z'/%3E%3Cpath fill='%23ffffff14' d='M0 274 160 186l82 54 126-88 96 64 84-50 152 83 82-41 118 66v46H0z'/%3E%3C/svg%3E");
+        background-size: cover;
+      }
+
+      .route-head.ecrins {
+        background:
+          linear-gradient(135deg, rgba(56, 74, 65, 0.96), rgba(155, 92, 37, 0.82)),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 320'%3E%3Cpath fill='%23ffffff24' d='M0 258 92 184l67 34 128-146 82 115 57-53 90 97 92-151 91 121 66-45 135 99v65H0z'/%3E%3Cpath fill='%23ffffff14' d='M0 292 134 224l84 40 97-60 111 42 115-58 117 67 96-38 146 73v30H0z'/%3E%3C/svg%3E");
+        background-size: cover;
+      }
+
+      .route-head h2 {
+        font-size: 1.65rem;
+      }
+
+      .tagline {
+        max-width: 560px;
+        color: rgba(255, 255, 255, 0.86);
+      }
+
+      .route-body {
+        padding: 20px 22px 24px;
+      }
+
+      .facts {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin: 0 0 18px;
+      }
+
+      .fact {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+        background: #fbfaf6;
+      }
+
+      .fact strong {
+        display: block;
+        margin-bottom: 2px;
+        font-size: 0.82rem;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+
+      .fact span {
+        font-weight: 750;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 16px 0 18px;
+        font-size: 0.94rem;
+      }
+
+      th,
+      td {
+        border-bottom: 1px solid var(--line);
+        padding: 10px 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        color: var(--muted);
+        font-size: 0.78rem;
+        text-transform: uppercase;
+      }
+
+      ul {
+        margin: 10px 0 0;
+        padding-left: 20px;
+      }
+
+      li + li {
+        margin-top: 6px;
+      }
+
+      .callout {
+        margin-top: 16px;
+        border-left: 4px solid var(--warning);
+        background: #fff7eb;
+        padding: 12px 14px;
+        color: #4e3925;
+      }
+
+      .links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 24px;
+      }
+
+      .card {
+        padding: 18px;
+      }
+
+      .card h3 {
+        margin: 0 0 8px;
+      }
+
+      .card a {
+        overflow-wrap: anywhere;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 24px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 880px) {
+        .summary,
+        .routes,
+        .links {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 560px) {
+        header {
+          padding-top: 38px;
+        }
+
+        .wrap {
+          width: min(100% - 24px, 1120px);
+        }
+
+        .route-head,
+        .route-body {
+          padding: 18px;
+        }
+
+        .facts {
+          grid-template-columns: 1fr;
+        }
+
+        table {
+          font-size: 0.86rem;
+        }
+
+        th,
+        td {
+          padding: 8px 6px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <p class="eyebrow">Rafa Ruta 2026</p>
+        <h1>Dos ideas de ruta de 3 dias con refugio: Belledonne y Ecrins</h1>
+        <p class="intro">
+          Comparativa para el primer fin de semana de julio: una ruta lacustre y salvaje en
+          Belledonne, y una alternativa mas alpina y espectacular en Valgaudemar, dentro del
+          macizo de los Ecrins.
+        </p>
+        <ul class="meta" aria-label="Datos principales del viaje">
+          <li class="pill">Fecha objetivo: 3-5 o 4-6 julio 2026</li>
+          <li class="pill">Formato: 3 dias / 2 noches</li>
+          <li class="pill">Etapas ideales: 10-15 km</li>
+          <li class="pill">Prioridad: paisajes fuertes, no demasiado tecnico</li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <section class="summary" aria-label="Resumen ejecutivo">
+          <article class="note">
+            <h2>Eleccion practica</h2>
+            <p>
+              Si vais con coche y quereis ambiente de alta montana, la opcion Ecrins /
+              Valgaudemar es la mas potente para esas fechas.
+            </p>
+          </article>
+          <article class="note">
+            <h2>Mas salvaje</h2>
+            <p>
+              Belledonne tiene mas lagos, menos infraestructura y un caracter mineral muy
+              bonito, pero Freydane puede estar delicado a primeros de julio.
+            </p>
+          </article>
+          <article class="note">
+            <h2>Atencion nieve</h2>
+            <p>
+              A principios de julio conviene llamar a los refugios unos dias antes para confirmar
+              neveros, torrentes y pasos en altura.
+            </p>
+          </article>
+        </section>
+
+        <section class="routes" aria-label="Alternativas">
+          <article class="route">
+            <div class="route-head belledonne">
+              <h2>Alternativa 1: Belledonne</h2>
+              <p class="tagline">
+                Circular por Lac du Crozet, Refuge de la Pra, lacs du Domenon, Col de
+                Freydane, Lac Blanc y Refuge Jean Collet.
+              </p>
+            </div>
+            <div class="route-body">
+              <div class="facts">
+                <div class="fact">
+                  <strong>Caracter</strong>
+                  <span>Lagos, granito, ambiente salvaje</span>
+                </div>
+                <div class="fact">
+                  <strong>Logistica</strong>
+                  <span>Circular desde Pre Raymond / Freydieres</span>
+                </div>
+                <div class="fact">
+                  <strong>Punto clave</strong>
+                  <span>Col de Freydane</span>
+                </div>
+                <div class="fact">
+                  <strong>Riesgo julio</strong>
+                  <span>Neveros y terreno mineral</span>
+                </div>
+              </div>
+
+              <h3>Etapas propuestas</h3>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Dia</th>
+                    <th>Ruta</th>
+                    <th>Distancia</th>
+                    <th>Comentario</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Pre Raymond - Lac du Crozet - Col de la Pra - Refuge de la Pra</td>
+                    <td>6-9 km</td>
+                    <td>Corto, pero con subida clara.</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>La Pra - Domenon - Col de Freydane - Lac Blanc - Jean Collet</td>
+                    <td>8-9 km</td>
+                    <td>El dia estrella y el mas tecnico.</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Jean Collet - Col de la Sitre - Col du Loup - Crozet - Pre Raymond</td>
+                    <td>9-12 km</td>
+                    <td>Buena circular, terreno alpino.</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <h3>Por que elegirla</h3>
+              <ul>
+                <li>Muy buena si quereis lagos: Crozet, Domenon, Lac Blanc.</li>
+                <li>Mas solitaria y menos domesticada que muchas rutas clasicas de Ecrins.</li>
+                <li>Permite acabar donde se deja el coche.</li>
+              </ul>
+
+              <div class="callout">
+                <strong>Decision para primeros de julio:</strong> hacerla solo si La Pra y Jean
+                Collet confirman que Freydane esta razonable. No meteria la Croix de Belledonne
+                salvo condiciones muy claras.
+              </div>
+            </div>
+          </article>
+
+          <article class="route">
+            <div class="route-head ecrins">
+              <h2>Alternativa 2: Ecrins / Valgaudemar</h2>
+              <p class="tagline">
+                Circular desde Gioberney por Pigeonnier, Chabourneou, Vallonpierre y el
+                Sentier du Ministre, bajo el Sirac y grandes cumbres de los Ecrins.
+              </p>
+            </div>
+            <div class="route-body">
+              <div class="facts">
+                <div class="fact">
+                  <strong>Caracter</strong>
+                  <span>Mas grandioso y glaciar</span>
+                </div>
+                <div class="fact">
+                  <strong>Logistica</strong>
+                  <span>Mejor con coche a Gioberney</span>
+                </div>
+                <div class="fact">
+                  <strong>Punto clave</strong>
+                  <span>Sirac, Vallonpierre, Pigeonnier</span>
+                </div>
+                <div class="fact">
+                  <strong>Riesgo julio</strong>
+                  <span>Torrentes y neveros puntuales</span>
+                </div>
+              </div>
+
+              <h3>Etapas propuestas</h3>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Dia</th>
+                    <th>Ruta</th>
+                    <th>Distancia</th>
+                    <th>Comentario</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Parking du Sentier du Ministre - Refuge du Pigeonnier</td>
+                    <td>5-6 km</td>
+                    <td>Subida directa al circo glaciar del Gioberney.</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>Pigeonnier - Plateau de Tiriere - Refuge de Chabourneou</td>
+                    <td>13-13.5 km</td>
+                    <td>Travesia panoramica, vistas a Rouies y Sirac.</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Chabourneou - Vallonpierre - Sentier du Ministre - parking</td>
+                    <td>15 km aprox.</td>
+                    <td>El dia mas completo; salida temprana recomendada.</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <h3>Por que elegirla</h3>
+              <ul>
+                <li>Mas espectacular visualmente: paredes, glaciares, cascadas y grandes cumbres.</li>
+                <li>Refugios con mucho caracter alpino.</li>
+                <li>Buena para coche: salida y llegada en la misma zona de Gioberney.</li>
+              </ul>
+
+              <div class="callout">
+                <strong>Decision para primeros de julio:</strong> es mi opcion favorita si vais
+                con coche. La navette Valgaudemar empieza el 6 de julio de 2026, asi que para el
+                finde 3-5 julio no conviene depender de transporte publico.
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="links" aria-label="Enlaces utiles">
+          <article class="card">
+            <h3>Belledonne: etapa clave</h3>
+            <p>
+              <a href="https://www.visorando.com/randonnee-refuge-la-pra-refuge-jean-collet/"
+                >La Pra - Jean Collet via Freydane</a
+              >
+            </p>
+          </article>
+          <article class="card">
+            <h3>Belledonne: refugios</h3>
+            <p>
+              <a href="https://refugedelapra.ffcam.fr/">Refuge de la Pra</a> y
+              <a href="https://www.refugejeancollet.com/">Refuge Jean Collet</a>
+            </p>
+          </article>
+          <article class="card">
+            <h3>Ecrins: ruta oficial</h3>
+            <p>
+              <a
+                href="https://destination.ecrins-parcnational.fr/fr/trek/992527-Tour-des-refuges-en-Valgaudemar-en-4-jours"
+                >Tour des refuges en Valgaudemar</a
+              >
+            </p>
+          </article>
+          <article class="card">
+            <h3>Ecrins: refugios</h3>
+            <p>
+              <a href="https://refugedupigeonnier.ffcam.fr/">Pigeonnier</a>,
+              <a href="https://www.chabourneou.fr/">Chabourneou</a> y
+              <a href="https://www.vallonpierre.com/">Vallonpierre</a>
+            </p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        Resumen preparado para decidir ruta. Antes de reservar, confirmar meteo, nieve, torrentes
+        y disponibilidad directamente con los refugios.
+      </div>
+    </footer>
+  </body>
+</html>
