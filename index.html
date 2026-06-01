@@ -117,7 +117,8 @@
 
       .note,
       .card,
-      .route {
+      .route,
+      .resource-card {
         background: var(--panel);
         border: 1px solid var(--line);
         border-radius: 8px;
@@ -248,23 +249,51 @@
         color: #4e3925;
       }
 
-      .links {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-        margin-top: 24px;
+      .resources {
+        margin-top: 28px;
       }
 
-      .card {
-        padding: 18px;
-      }
-
-      .card h3 {
+      .resources h2 {
         margin: 0 0 8px;
       }
 
-      .card a {
+      .resource-intro {
+        max-width: 800px;
+        margin: 0 0 16px;
+        color: var(--muted);
+      }
+
+      .resource-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 16px;
+      }
+
+      .card,
+      .resource-card {
+        padding: 18px;
+      }
+
+      .card h3,
+      .resource-card h3 {
+        margin: 0 0 8px;
+      }
+
+      .card a,
+      .resource-card a {
         overflow-wrap: anywhere;
+      }
+
+      .resource-card ul {
+        margin-top: 10px;
+      }
+
+      .resource-note {
+        display: block;
+        margin-top: 3px;
+        color: var(--muted);
+        font-size: 0.9rem;
       }
 
       footer {
@@ -277,7 +306,7 @@
       @media (max-width: 880px) {
         .summary,
         .routes,
-        .links {
+        .resource-grid {
           grid-template-columns: 1fr;
         }
       }
@@ -508,39 +537,193 @@
           </article>
         </section>
 
-        <section class="links" aria-label="Enlaces utiles">
-          <article class="card">
-            <h3>Belledonne: etapa clave</h3>
-            <p>
-              <a href="https://www.visorando.com/randonnee-refuge-la-pra-refuge-jean-collet/"
-                >La Pra - Jean Collet via Freydane</a
-              >
-            </p>
-          </article>
-          <article class="card">
-            <h3>Belledonne: refugios</h3>
-            <p>
-              <a href="https://refugedelapra.ffcam.fr/">Refuge de la Pra</a> y
-              <a href="https://www.refugejeancollet.com/">Refuge Jean Collet</a>
-            </p>
-          </article>
-          <article class="card">
-            <h3>Ecrins: ruta oficial</h3>
-            <p>
-              <a
-                href="https://destination.ecrins-parcnational.fr/fr/trek/992527-Tour-des-refuges-en-Valgaudemar-en-4-jours"
-                >Tour des refuges en Valgaudemar</a
-              >
-            </p>
-          </article>
-          <article class="card">
-            <h3>Ecrins: refugios</h3>
-            <p>
-              <a href="https://refugedupigeonnier.ffcam.fr/">Pigeonnier</a>,
-              <a href="https://www.chabourneou.fr/">Chabourneou</a> y
-              <a href="https://www.vallonpierre.com/">Vallonpierre</a>
-            </p>
-          </article>
+        <section class="resources" aria-label="Enlaces para preparar y reservar">
+          <h2>Enlaces para preparar y reservar</h2>
+          <p class="resource-intro">
+            Tracks, GPX/PDF, fotos, blogs, refugios y accesos. Los refugios mandan:
+            confirmar estado de neveros, torrentes y disponibilidad antes de cerrar el plan.
+          </p>
+
+          <div class="resource-grid">
+            <article class="resource-card">
+              <h3>Belledonne: tracks y etapas</h3>
+              <ul>
+                <li>
+                  <a href="https://www.altituderando.com/Refuge-de-la-Pra-par-Pre-Raymond"
+                    >Pre Raymond - Lac du Crozet - Refuge de la Pra</a
+                  >
+                  <span class="resource-note">Topo, fotos y descarga GPX/PDF con cuenta gratuita.</span>
+                </li>
+                <li>
+                  <a href="https://www.isere-rando.com/topos/refuge-de-la-pra-par-lac-crozet/"
+                    >Refuge de la Pra por Lac du Crozet</a
+                  >
+                  <span class="resource-note">Blog local con descripcion, fotos y enlace de GPX.</span>
+                </li>
+                <li>
+                  <a href="https://www.visorando.com/randonnee-refuge-la-pra-refuge-jean-collet/"
+                    >La Pra - Jean Collet por Domenon, Freydane y Lac Blanc</a
+                  >
+                  <span class="resource-note">Ficha con mapa, fotos, GPX/PDF y comentarios sobre nieve.</span>
+                </li>
+                <li>
+                  <a href="https://www.alpes-isere.com/itineraire/gr738-etape-9-refuge-jean-collet-refuge-de-la-pra-5326200/"
+                    >GR738 etapa 9: Jean Collet - La Pra</a
+                  >
+                  <span class="resource-note">Pagina oficial con distancia, desnivel, GPX y PDF.</span>
+                </li>
+                <li>
+                  <a href="https://static.apidae-tourisme.com/filestore/objets-touristiques/plans/175/71/8472495/exp_etape%2B9-%2BRefuge%2BJean%2BCollet-Refuge%2Bde%2BLa%2BPra.gpx"
+                    >GPX directo de la etapa Jean Collet - La Pra</a
+                  >
+                  <span class="resource-note">Para montar la vuelta por Col de la Sitre / Col du Loup.</span>
+                </li>
+                <li>
+                  <a href="https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/240/228/13231344/Etape%2B9%2BRefuge%2BJean%2BCollet.pdf"
+                    >PDF directo de la etapa Jean Collet - La Pra</a
+                  >
+                </li>
+              </ul>
+            </article>
+
+            <article class="resource-card">
+              <h3>Belledonne: fotos, blogs y condiciones</h3>
+              <ul>
+                <li>
+                  <a href="https://www.fred-38.fr/pages/topos/belledonne/glacier-de-freydane-boucle-3-jours-ign-3335-ot.html"
+                    >Boucle Glacier de Freydane en 3 dias</a
+                  >
+                  <span class="resource-note">Cronica visual util para imaginar el terreno mineral.</span>
+                </li>
+                <li>
+                  <a href="https://www.refuges.info/point/9394/passage-delicat/col-de-Freydane/"
+                    >Col de Freydane en refuges.info</a
+                  >
+                  <span class="resource-note">Punto delicado a revisar si queda nieve a primeros de julio.</span>
+                </li>
+                <li>
+                  <a href="https://www.visorando.com/randonnee-la-pra-croix-de-belledonne-la-pra/"
+                    >Extra posible: Croix de Belledonne desde La Pra</a
+                  >
+                  <span class="resource-note">Solo con meteo y condiciones claras; no lo meteria como obligatorio.</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="resource-card">
+              <h3>Belledonne: refugios, reserva y acceso</h3>
+              <ul>
+                <li>
+                  <a href="https://refugedelapra.ffcam.fr/">Refuge de la Pra</a>,
+                  <a href="https://refugedelapra.ffcam.fr/reservation.html">reserva</a> y
+                  <a href="https://refugedelapra.ffcam.fr/acces.html">acceso</a>
+                  <span class="resource-note">La pagina de acceso lista opciones por Freydieres / Pre Raymond.</span>
+                </li>
+                <li>
+                  <a href="https://www.refugejeancollet.com/">Refuge Jean Collet</a>,
+                  <a href="https://www.refugejeancollet.com/restauration-et-h%C3%A9bergement/"
+                    >alojamiento</a
+                  >
+                  y <a href="https://www.refugejeancollet.com/l-acc%C3%A8s/">acceso</a>
+                  <span class="resource-note">Llamar para confirmar Freydane y los pasos de la vuelta.</span>
+                </li>
+                <li>
+                  <a href="https://belledonne-chartreuse.com/offres/randonnee-le-lac-du-crozet-revel-fr-4696386/"
+                    >Oficina Belledonne Chartreuse: Lac du Crozet</a
+                  >
+                  <span class="resource-note">Ficha turistica del punto de salida en Pre Raymond.</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="resource-card">
+              <h3>Ecrins: ruta oficial, GPX y PDF</h3>
+              <ul>
+                <li>
+                  <a href="https://destination.ecrins-parcnational.fr/fr/trek/992527-Tour-des-refuges-en-Valgaudemar-en-4-jours"
+                    >Tour des refuges en Valgaudemar en 4 jours</a
+                  >
+                  <span class="resource-note">Pagina oficial: etapas, mapa, fotos, GPX y KML.</span>
+                </li>
+                <li>
+                  <a href="https://geotrek-admin.ecrins-parcnational.fr/api/fr/treks/992527/tour-des-refuges-en-valgaudemar-en-4-jours.gpx"
+                    >GPX directo del tour completo</a
+                  >
+                </li>
+                <li>
+                  <a href="https://geotrek-admin.ecrins-parcnational.fr/api/fr/treks/992527/tour-des-refuges-en-valgaudemar-en-4-jours.pdf?portal=1"
+                    >PDF oficial del tour completo</a
+                  >
+                </li>
+                <li>
+                  <a href="https://ecrins.alpes-refuges.fr/fiche-circuit-a-la-decouverte-des-refuges-autour-du-gioberney-en-boucle-champsaur-valgaudemar-champoleon-valjouffrey-57an2pf1ghns.html"
+                    >Circuit refugios autour du Gioberney</a
+                  >
+                  <span class="resource-note">Alternativa desde el portal de refugios, con carnet de route.</span>
+                </li>
+                <li>
+                  <a href="https://ecrins.alpes-refuges.fr/carnet-de-route-57an2pf1ghns.pdf?LANG=FR"
+                    >PDF / carnet de route Alpes Refuges</a
+                  >
+                </li>
+              </ul>
+            </article>
+
+            <article class="resource-card">
+              <h3>Ecrins: etapas con descripcion y fotos</h3>
+              <ul>
+                <li>
+                  <a href="https://destination.ecrins-parcnational.fr/trek/992910-Du-Parking-du-sentier-du-ministre-au-Refuge-du-Pigeonnier?parentId=992527"
+                    >Dia 1: Sentier du Ministre - Pigeonnier</a
+                  >
+                </li>
+                <li>
+                  <a href="https://destination.ecrins-parcnational.fr/trek/942737-Du-refuge-du-Pigeonnier-au-refuge-de-Chabourneou?parentId=992527"
+                    >Dia 2: Pigeonnier - Chabourneou</a
+                  >
+                </li>
+                <li>
+                  <a href="https://destination.ecrins-parcnational.fr/fr/trek/992919-Du-refuge-de-Chabourneou-au-refuge-de-Vallonpierre%2C-par-le-col-de-Vallonpierre?parentId=992527"
+                    >Dia 3a: Chabourneou - Vallonpierre por Col de Vallonpierre</a
+                  >
+                </li>
+                <li>
+                  <a href="https://destination.ecrins-parcnational.fr/trek/942741-Du-refuge-de-Vallonpierre-au-parking-du-sentier-du-ministre?parentId=992527"
+                    >Dia 3b: Vallonpierre - parking del Sentier du Ministre</a
+                  >
+                  <span class="resource-note">Si se hace en 3 dias, juntar 3a + 3b y salir temprano.</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="resource-card">
+              <h3>Ecrins: refugios, reservas y transporte</h3>
+              <ul>
+                <li>
+                  <a href="https://refugedupigeonnier.ffcam.fr/">Refuge du Pigeonnier</a>,
+                  <a href="https://refugedupigeonnier.ffcam.fr/reservation.html">reserva</a> y
+                  <a href="https://refugedupigeonnier.ffcam.fr/acces.html">acceso</a>
+                </li>
+                <li>
+                  <a href="https://www.chabourneou.fr/">Refuge de Chabourneou</a>
+                  <span class="resource-note">La web incluye reserva online, telefono y notas de acceso.</span>
+                </li>
+                <li>
+                  <a href="https://www.vallonpierre.com/">Refuge de Vallonpierre</a>,
+                  <a href="https://refugevallonpierre.ffcam.fr/reservation.html">reserva FFCAM</a> y
+                  <a href="https://refugevallonpierre.ffcam.fr/acces.html">acceso</a>
+                </li>
+                <li>
+                  <a href="https://www.champsaur-valgaudemar.com/offres/navette-du-valgaudemar-saint-firmin-fr-2301984/"
+                    >Navette du Valgaudemar</a
+                  >
+                  <span class="resource-note">
+                    En 2026 aparece del 6 julio al 23 agosto; para el finde 3-5 julio, coche.
+                  </span>
+                </li>
+              </ul>
+            </article>
+          </div>
         </section>
       </div>
     </main>
