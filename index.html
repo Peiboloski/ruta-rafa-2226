@@ -118,6 +118,7 @@
       .note,
       .card,
       .route,
+      .variant,
       .resource-card {
         background: var(--panel);
         border: 1px solid var(--line);
@@ -153,6 +154,11 @@
         overflow: hidden;
       }
 
+      .variant {
+        margin-top: 24px;
+        overflow: hidden;
+      }
+
       .route-head {
         padding: 22px;
         color: #fff;
@@ -183,6 +189,16 @@
 
       .route-body {
         padding: 20px 22px 24px;
+      }
+
+      .variant-body {
+        padding: 20px 22px 24px;
+      }
+
+      .variant-body > p {
+        max-width: 840px;
+        margin: 0 0 16px;
+        color: var(--muted);
       }
 
       .facts {
@@ -230,6 +246,14 @@
         color: var(--muted);
         font-size: 0.78rem;
         text-transform: uppercase;
+      }
+
+      .table-scroll {
+        overflow-x: auto;
+      }
+
+      .table-scroll table {
+        min-width: 820px;
       }
 
       ul {
@@ -296,6 +320,33 @@
         font-size: 0.9rem;
       }
 
+      .availability {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        margin: 18px 0;
+      }
+
+      .availability div {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fbfaf6;
+        padding: 12px;
+      }
+
+      .availability strong {
+        display: block;
+        font-size: 0.82rem;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+
+      .availability span {
+        display: block;
+        margin-top: 3px;
+        font-weight: 750;
+      }
+
       footer {
         border-top: 1px solid var(--line);
         padding: 24px;
@@ -306,7 +357,8 @@
       @media (max-width: 880px) {
         .summary,
         .routes,
-        .resource-grid {
+        .resource-grid,
+        .availability {
           grid-template-columns: 1fr;
         }
       }
@@ -336,6 +388,10 @@
         th,
         td {
           padding: 8px 6px;
+        }
+
+        .availability {
+          gap: 8px;
         }
       }
     </style>
@@ -535,6 +591,120 @@
               </div>
             </div>
           </article>
+        </section>
+
+        <section class="variant" aria-label="Variante Ecrins ajustada por disponibilidad">
+          <div class="route-head ecrins">
+            <h2>Variante recomendada: Chabourneou + Clot-Xavier Blanc</h2>
+            <p class="tagline">
+              Mantiene el corazon de la ruta de los Ecrins pasando por Chabourneou,
+              Vallonpierre y, si hay energia, el Col de Vallonpierre. La segunda noche baja
+              al Clot-Xavier Blanc porque Vallonpierre y Pigeonnier estan llenos el sabado.
+            </p>
+          </div>
+          <div class="variant-body">
+            <p>
+              Disponibilidad consultada el 2 de junio de 2026 para 2 personas. Reservar cuanto
+              antes y confirmar con los refugios el estado de neveros, torrentes y pasos altos
+              unos dias antes de salir.
+            </p>
+
+            <div class="availability" aria-label="Disponibilidad de refugios">
+              <div>
+                <strong>Viernes 03/07</strong>
+                <span>Chabourneou: 28 plazas</span>
+              </div>
+              <div>
+                <strong>Sabado 04/07</strong>
+                <span>Clot-Xavier Blanc: 23 plazas</span>
+              </div>
+              <div>
+                <strong>Sabado 04/07</strong>
+                <span>Vallonpierre: completo</span>
+              </div>
+              <div>
+                <strong>Sabado 04/07</strong>
+                <span>Pigeonnier: completo</span>
+              </div>
+            </div>
+
+            <h3>Plan por dias</h3>
+            <div class="table-scroll">
+              <table>
+              <thead>
+                <tr>
+                  <th>Dia</th>
+                  <th>Dormir</th>
+                  <th>Ruta</th>
+                  <th>Distancia</th>
+                  <th>Enlaces</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Vie 3 julio</td>
+                  <td>Refuge de Chabourneou</td>
+                  <td>
+                    Dejar coche en Clot-Xavier Blanc / Rif du Sap y subir por la zona del
+                    Crepon hacia Chabourneou.
+                  </td>
+                  <td>7-9 km aprox.; +650/+750 m estimados</td>
+                  <td>
+                    <a href="https://refugechabourneou.ffcam.fr/reservation.html"
+                      >reserva Chabourneou</a
+                    >,
+                    <a href="https://refugechabourneou.ffcam.fr/presentation-du-refuge.html"
+                      >acceso Chabourneou</a
+                    >,
+                    <a href="https://destination.ecrins-parcnational.fr/trek/920057-De-Chabourneou-a-Vallonpierre-par-le-sentier-du-Ministre"
+                      >topo Crepon-Chabourneou-Vallonpierre</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>Sab 4 julio</td>
+                  <td>Refuge du Clot - Xavier Blanc</td>
+                  <td>
+                    Chabourneou - Vallonpierre - bajada por GR54 / Sentier du Ministre -
+                    Clot-Xavier Blanc. Extra posible: ida/vuelta al Col de Vallonpierre.
+                  </td>
+                  <td>11 km sin col; 15-16 km con col; dia largo</td>
+                  <td>
+                    <a href="https://geotrek-admin.ecrins-parcnational.fr/api/fr/treks/992919/du-refuge-de-chabourneou-au-refuge-de-vallonpierre-par-le-col-de-vallonpierre.pdf?portal=1"
+                      >Chabourneou-Vallonpierre por el col</a
+                    >,
+                    <a href="https://www.champsaur-valgaudemar.com/app/uploads/champsaur-valgaudemar/2020/08/tour-des-refuges-en-valgaudemar.pdf"
+                      >Tour des Refuges etapa 7</a
+                    >,
+                    <a href="https://chaletduclot.ffcam.fr/reservation.html"
+                      >reserva Clot-Xavier Blanc</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td>Dom 5 julio</td>
+                  <td>Sin refugio</td>
+                  <td>
+                    Dia de recuperacion: cascadas del Valgaudemar, Gioberney, o Lac du Lauzon
+                    si queda energia. El coche queda en la zona del Clot.
+                  </td>
+                  <td>0-6 km; hasta +442 m si se sube al Lauzon</td>
+                  <td>
+                    <a href="https://valgau.fr/gioberney/">Gioberney y Voile de la Mariee</a>,
+                    <a href="https://valgau.fr/lac-du-lauzon/">Lac du Lauzon</a>,
+                    <a href="https://chaletduclot.ffcam.fr/">Refuge du Clot</a>
+                  </td>
+                </tr>
+              </tbody>
+              </table>
+            </div>
+
+            <div class="callout">
+              <strong>Lectura practica:</strong> el sabado conserva lo mas bonito de la idea
+              original. El Col de Vallonpierre es un extra, no una obligacion: si hay nieve,
+              lluvia o cansancio, mejor hacer Chabourneou - Vallonpierre - Clot sin col.
+            </div>
+          </div>
         </section>
 
         <section class="resources" aria-label="Enlaces para preparar y reservar">
